@@ -1,0 +1,53 @@
+name: Actualizar precios desde Gianitech
+
+on:
+  schedule:
+    # Todos los días a las 09:00 hora Argentina (12:00 UTC)
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Actualizar precios en index.html
+        env:
+          NIGHT_SCENT_PASSWORD: ${{ secrets.NIGHT_SCENT_PASSWORD }}
+        run: |
+          if [ -z "$NIGHT_SCENT_PASSWORD" ]; then
+            echo "ERROR: Falta configurar el Secret NIGHT_SCENT_PASSWORD en Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          python actualizar_precios.py --yes
+
+      - name: Mostrar resumen en GitHub Actions
+        if: always()
+        run: |
+          if [ -f reporte_precios.txt ]; then
+            echo '```text' >> "$GITHUB_STEP_SUMMARY"
+            cat reporte_precios.txt >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Guardar y publicar cambios si hubo modificaciones
+        run: |
+          if git diff --quiet index.html; then
+            echo "No hubo cambios de precio."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Actualizar precios desde Gianitech x5 ($(date -u +'%Y-%m-%d'))"
+          git push

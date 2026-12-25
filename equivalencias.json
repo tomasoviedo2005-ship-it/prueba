@@ -1,0 +1,1156 @@
+{
+  "_nota": "Equivalencias entre el nombre en privado.html y el ID fijo del producto en gianitechimport.com",
+  "escala": "5",
+  "productos": {
+    "9PM Black": {
+      "id": "p-9c1bf9738",
+      "proveedor": "9Pm Black",
+      "marca": "Afnan"
+    },
+    "9AM Dive EDP": {
+      "id": "p-551f021a1",
+      "proveedor": "9Am Dive",
+      "marca": "Afnan"
+    },
+    "9PM Rebel": {
+      "id": "p-21436a923",
+      "proveedor": "9Pm Rebel",
+      "marca": "Afnan"
+    },
+    "9PM Night Out": {
+      "id": "p-cb713cd7f",
+      "proveedor": "9Pm Night Out",
+      "marca": "Afnan"
+    },
+    "Turathi Electric": {
+      "id": "p-50288b2be",
+      "proveedor": "Turathi Electric",
+      "marca": "Afnan"
+    },
+    "Turathi Blue": {
+      "id": "p-3d5a0221e",
+      "proveedor": "Turathi Blue",
+      "marca": "Afnan"
+    },
+    "Supremacy": {
+      "id": "p-b8873ef3b",
+      "proveedor": "Supremacy Collectors",
+      "marca": "Afnan"
+    },
+    "Supremacy Gold": {
+      "id": "p-784ac8ca8",
+      "proveedor": "Supremacy gold",
+      "marca": "Afnan"
+    },
+    "Supremacy Not Only Intense": {
+      "id": "p-08ea42d1f",
+      "proveedor": "Supremacy Not Only Intense",
+      "marca": "Afnan"
+    },
+    "Amber Oud Aqua Dubai": {
+      "id": "p-3e4c6f1ab",
+      "proveedor": "Amber Oud Aqua Dubai",
+      "marca": "Al Haramain"
+    },
+    "Amber Oud Gold Edition EDP": {
+      "id": "p-13b629480",
+      "proveedor": "Amber Oud Gold",
+      "marca": "Al Haramain"
+    },
+    "Amber Oud Dubai Night EDP": {
+      "id": "p-a668c3d91",
+      "proveedor": "Amber Oud Dubai Night",
+      "marca": "Al Haramain"
+    },
+    "Amber Oud Black Edition": {
+      "id": "p-ebbe2d673",
+      "proveedor": "Amber Oud Gold Black",
+      "marca": "Al Haramain"
+    },
+    "Odyssey Mandarin Sky": {
+      "id": "p-5d0ef6643",
+      "proveedor": "Mandarin Sky",
+      "marca": "Armaf"
+    },
+    "Odyssey Homme White Edition": {
+      "id": "p-47d35f480",
+      "proveedor": "Odyssey Homme White",
+      "marca": "Armaf"
+    },
+    "Odyssey Homme EDP": {
+      "id": "p-4e277ba7d",
+      "proveedor": "Odyssey Homme",
+      "marca": "Armaf"
+    },
+    "Odyssey Aqua": {
+      "id": "p-f6c6807cd",
+      "proveedor": "Odyssey Aqua",
+      "marca": "Armaf"
+    },
+    "Odyssey Candee EDP": {
+      "id": "p-055adde44",
+      "proveedor": "Odyssey Cande",
+      "marca": "Armaf"
+    },
+    "Odyssey Limoni": {
+      "id": "p-ae983cb38",
+      "proveedor": "Limoni",
+      "marca": "Armaf"
+    },
+    "Odyssey Mandarin Sky Vintage": {
+      "id": "p-23e77b553",
+      "proveedor": "Mandarin Sky Vintage",
+      "marca": "Armaf"
+    },
+    "Odyssey Artisto": {
+      "id": "p-94a91c2dc",
+      "proveedor": "Artisto",
+      "marca": "Armaf"
+    },
+    "Odyssey Bahamas": {
+      "id": "p-bd599f039",
+      "proveedor": "Bahamas",
+      "marca": "Armaf"
+    },
+    "Odyssey Go Mango": {
+      "id": "p-7c527dbc5",
+      "proveedor": "Go Mango",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Intense Man": {
+      "id": "p-58952f374",
+      "proveedor": "Cdn Intense Man",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Urban Man Elixir": {
+      "id": "p-5f3fdec63",
+      "proveedor": "Cdn Urban Man Elixir",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Untold": {
+      "id": "p-5a2df48fc",
+      "proveedor": "Cdn Untold",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Iconic": {
+      "id": "p-31d9a3bf0",
+      "proveedor": "Cdn Iconic",
+      "marca": "Armaf"
+    },
+    "CDN Bling": {
+      "id": "p-70756a074",
+      "proveedor": "Cdn Bling",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Intense Overdose": {
+      "id": "p-c201e7355",
+      "proveedor": "Cdn Overdose",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Woman": {
+      "id": "p-b493c5a5e",
+      "proveedor": "Cdn Woman",
+      "marca": "Armaf"
+    },
+    "Maleka": {
+      "id": "p-ad42f0688",
+      "proveedor": "Cdn Maleka",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Elite": {
+      "id": "p-79896a5cb",
+      "proveedor": "CDN Elite",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Milestone": {
+      "id": "p-8ab2f8458",
+      "proveedor": "Cdn Milestone",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Sillage": {
+      "id": "p-5a4927c2b",
+      "proveedor": "Cdn Sillage",
+      "marca": "Armaf"
+    },
+    "Club de Nuit Precieux": {
+      "id": "p-9850711a3",
+      "proveedor": "Precieux",
+      "marca": "Armaf"
+    },
+    "Checkmate King": {
+      "id": "p-77a90656d",
+      "proveedor": "Checkmate King",
+      "marca": "Armaf"
+    },
+    "Beach Party": {
+      "id": "p-3b41b7054",
+      "proveedor": "Beach Party",
+      "marca": "Armaf"
+    },
+    "Island Bliss": {
+      "id": "p-946add1bf",
+      "proveedor": "Island Bliss",
+      "marca": "Armaf"
+    },
+    "Yum Yum": {
+      "id": "p-8576e0510",
+      "proveedor": "Yum Yum",
+      "marca": "Armaf"
+    },
+    "Bharara King EDP": {
+      "id": "p-0aa03f293",
+      "proveedor": "King Edp",
+      "marca": "Bharara"
+    },
+    "Bharara Ramses": {
+      "id": "p-c964fd239",
+      "proveedor": "Ramses",
+      "marca": "Bharara"
+    },
+    "Bharara King 120ml": {
+      "id": "p-418088318",
+      "proveedor": "King 120ml",
+      "marca": "Bharara"
+    },
+    "Bharara King Parfum": {
+      "id": "p-6cef6d9b6",
+      "proveedor": "King Parfum",
+      "marca": "Bharara"
+    },
+    "Bharara Rey de Reyes": {
+      "id": "p-2713be120",
+      "proveedor": "Rey De Reyes",
+      "marca": "Bharara"
+    },
+    "Rome": {
+      "id": "p-461975d9d",
+      "proveedor": "Beauty Rome Extradose",
+      "marca": "Bharara"
+    },
+    "Rome La Bomba": {
+      "id": "p-35e6c9ccf",
+      "proveedor": "Rome La Bomba",
+      "marca": "Bharara"
+    },
+    "Rome Pour Femme": {
+      "id": "p-78d739342",
+      "proveedor": "Beauty Rome Extradose Fem",
+      "marca": "Bharara"
+    },
+    "Khamrah Qahwa": {
+      "id": "p-eaaea2b42",
+      "proveedor": "Khamrah Qahwa",
+      "marca": "Lattafa"
+    },
+    "Khamrah": {
+      "id": "p-66c6326e3",
+      "proveedor": "Khamrah",
+      "marca": "Lattafa"
+    },
+    "Khamrah Waha": {
+      "id": "p-d7993a584",
+      "proveedor": "Khamrah Waha",
+      "marca": "Lattafa"
+    },
+    "Khamrah Dukhan": {
+      "id": "p-8b574abcf",
+      "proveedor": "Khamrah Dukhan",
+      "marca": "Lattafa"
+    },
+    "Asad Bourbon EDP": {
+      "id": "p-a1b1c7b55",
+      "proveedor": "Asad Bourbon",
+      "marca": "Lattafa"
+    },
+    "Asad Elixir": {
+      "id": "p-b1b571e73",
+      "proveedor": "Asad Elixir",
+      "marca": "Lattafa"
+    },
+    "Asad EDP": {
+      "id": "p-041f00588",
+      "proveedor": "Asad",
+      "marca": "Lattafa"
+    },
+    "Confidential Gold": {
+      "id": "p-b06c55942",
+      "proveedor": "Confidential Gold",
+      "marca": "Lattafa"
+    },
+    "Confidential Platinum": {
+      "id": "p-f985b3dae",
+      "proveedor": "Confidential Platinium",
+      "marca": "Lattafa"
+    },
+    "The Kingdom EDP White": {
+      "id": "p-dabca5fc6",
+      "proveedor": "The Kingdom",
+      "marca": "Lattafa"
+    },
+    "The Kingdom Femme": {
+      "id": "p-9c92b0c41",
+      "proveedor": "The Kingdom Fem",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud For Glory EDP": {
+      "id": "p-23fce7a96",
+      "proveedor": "Oud For Glory",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud Honor and Glory": {
+      "id": "p-001097d0c",
+      "proveedor": "Honor & Glory",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud Amethyst EDP": {
+      "id": "p-1cc0bf7d2",
+      "proveedor": "Amethyst",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud Noble Blush EDP": {
+      "id": "p-567415bdc",
+      "proveedor": "Noble Blush",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud Sublime EDP": {
+      "id": "p-e28564b7d",
+      "proveedor": "Sublime",
+      "marca": "Lattafa"
+    },
+    "Badee Al Oud Black": {
+      "id": "p-7c5467c9a",
+      "proveedor": "Badee Al Oud Black",
+      "marca": "Lattafa"
+    },
+    "Her Confession": {
+      "id": "p-683e36cb8",
+      "proveedor": "Her Confession",
+      "marca": "Lattafa"
+    },
+    "Fakhar Black EDP": {
+      "id": "p-7286ec967",
+      "proveedor": "Fakhar Negro Gris",
+      "marca": "Lattafa"
+    },
+    "Fakhar Rose": {
+      "id": "p-6636404e8",
+      "proveedor": "Fakhar Rose",
+      "marca": "Lattafa"
+    },
+    "Fakhar Gold": {
+      "id": "p-9586cf9a1",
+      "proveedor": "Fakhar Gold",
+      "marca": "Lattafa"
+    },
+    "Pisa": {
+      "id": "p-c19fbcd6b",
+      "proveedor": "Pisa",
+      "marca": "Lattafa"
+    },
+    "Yara Pink EDP": {
+      "id": "p-afcd7ef27",
+      "proveedor": "Yara Rosa",
+      "marca": "Lattafa"
+    },
+    "Yara Elixir": {
+      "id": "p-0d25b1f9f",
+      "proveedor": "Yara Elixir",
+      "marca": "Lattafa"
+    },
+    "Yara Candy EDP": {
+      "id": "p-9274f69bd",
+      "proveedor": "Yara Candy",
+      "marca": "Lattafa"
+    },
+    "Yara Moi EDP": {
+      "id": "p-8a5e7083f",
+      "proveedor": "Yara Moi",
+      "marca": "Lattafa"
+    },
+    "Yara Tous": {
+      "id": "p-959011135",
+      "proveedor": "Yara Tous",
+      "marca": "Lattafa"
+    },
+    "Angham": {
+      "id": "p-858cd88e0",
+      "proveedor": "Angham",
+      "marca": "Lattafa"
+    },
+    "Angham Second Song": {
+      "id": "p-b3ab801ca",
+      "proveedor": "Angham Second Song",
+      "marca": "Lattafa"
+    },
+    "Mayar": {
+      "id": "p-bfd4d64dc",
+      "proveedor": "Mayar Rosa",
+      "marca": "Lattafa"
+    },
+    "Mayar Natural Intense EDP": {
+      "id": "p-38f025776",
+      "proveedor": "Mayar Natural Intense",
+      "marca": "Lattafa"
+    },
+    "Mayar Cherry Intense EDP": {
+      "id": "p-07a34284c",
+      "proveedor": "Mayar Cherry Intense",
+      "marca": "Lattafa"
+    },
+    "Eclaire": {
+      "id": "p-fd7a083f1",
+      "proveedor": "Eclaire",
+      "marca": "Lattafa"
+    },
+    "Emaan": {
+      "id": "p-c4af68e2c",
+      "proveedor": "Emaan",
+      "marca": "Lattafa"
+    },
+    "Victoria": {
+      "id": "p-04927c6bb",
+      "proveedor": "Victoria",
+      "marca": "Lattafa"
+    },
+    "Vintage Radio": {
+      "id": "p-fc7cc5b48",
+      "proveedor": "Vintage Radio",
+      "marca": "Lattafa"
+    },
+    "Hayatti Black": {
+      "id": "p-be29dbe41",
+      "proveedor": "Hayatti Black",
+      "marca": "Lattafa"
+    },
+    "Hayatti Al Maleky": {
+      "id": "p-2ca53ae87",
+      "proveedor": "Hayaati Al Maleky",
+      "marca": "Lattafa"
+    },
+    "Qimmah for Woman": {
+      "id": "p-3c86a9b0b",
+      "proveedor": "Qimma For Woman",
+      "marca": "Lattafa"
+    },
+    "Teriaq": {
+      "id": "p-efc583dce",
+      "proveedor": "Teriaq",
+      "marca": "Lattafa"
+    },
+    "Ameerat Al Arab Prive Rose": {
+      "id": "p-5de4cfdef",
+      "proveedor": "Ameerat Al Arab Prive Rose",
+      "marca": "Lattafa"
+    },
+    "Ameerat Al Arab": {
+      "id": "p-1f935d8a2",
+      "proveedor": "Ameerat Al Arab Red",
+      "marca": "Lattafa"
+    },
+    "Ajwad": {
+      "id": "p-5d801bfb7",
+      "proveedor": "Ajwad",
+      "marca": "Lattafa"
+    },
+    "Atlas": {
+      "id": "p-ef88ea11d",
+      "proveedor": "Atlas",
+      "marca": "Lattafa"
+    },
+    "Atlas Canyon": {
+      "id": "p-f0eecc304",
+      "proveedor": "Atlas Canyon",
+      "marca": "Lattafa"
+    },
+    "Art of Universe": {
+      "id": "p-de26abad5",
+      "proveedor": "Art Of Universe",
+      "marca": "Lattafa"
+    },
+    "Ansaam Gold": {
+      "id": "p-09128c0cd",
+      "proveedor": "Ansam Gold",
+      "marca": "Lattafa"
+    },
+    "Ansaam Silver": {
+      "id": "p-32bd81ded",
+      "proveedor": "Ansam Silver",
+      "marca": "Lattafa"
+    },
+    "His Confession": {
+      "id": "p-efaf81c82",
+      "proveedor": "His Confession",
+      "marca": "Lattafa"
+    },
+    "Nebras": {
+      "id": "p-5685c6826",
+      "proveedor": "Nebras",
+      "marca": "Lattafa"
+    },
+    "Island Dreams": {
+      "id": "p-eb16316f8",
+      "proveedor": "Island Dreams",
+      "marca": "Lattafa"
+    },
+    "Island": {
+      "id": "p-878f10915",
+      "proveedor": "Island Khadlaj",
+      "marca": "Lattafa"
+    },
+    "Island Vanilla Dunes": {
+      "id": "p-fd293143f",
+      "proveedor": "Island Vainilla Dunes",
+      "marca": "Lattafa"
+    },
+    "Dunescape": {
+      "id": "p-9ba1e0e6c",
+      "proveedor": "Dunescape",
+      "marca": "Lattafa"
+    },
+    "Qaed Al Fursan": {
+      "id": "p-4e32240d2",
+      "proveedor": "Qaed Al Fursan Negro",
+      "marca": "Lattafa"
+    },
+    "Emeer": {
+      "id": "p-42b588274",
+      "proveedor": "Emeer",
+      "marca": "Lattafa"
+    },
+    "Haya": {
+      "id": "p-17ca481cc",
+      "proveedor": "Haya",
+      "marca": "Lattafa"
+    },
+    "Musamam Blanco": {
+      "id": "p-354f5a5ce",
+      "proveedor": "Musamam Blanco",
+      "marca": "Lattafa"
+    },
+    "Salvo Elixir": {
+      "id": "p-6cb58ccdb",
+      "proveedor": "Salvo Elixir",
+      "marca": "Maison Alhambra"
+    },
+    "Salvo Intense": {
+      "id": "p-83b490b8d",
+      "proveedor": "Salvo Intense",
+      "marca": "Maison Alhambra"
+    },
+    "Salvo EDP": {
+      "id": "p-0e9bfa121",
+      "proveedor": "Salvo Edp",
+      "marca": "Maison Alhambra"
+    },
+    "Philos Pura": {
+      "id": "p-807d0344d",
+      "proveedor": "Philos Pura",
+      "marca": "Maison Alhambra"
+    },
+    "Philos Centro 100ml": {
+      "id": "p-a6cf77702",
+      "proveedor": "Philos Centro",
+      "marca": "Maison Alhambra"
+    },
+    "La Vivacité": {
+      "id": "p-8d79ee2b6",
+      "proveedor": "La Vive Cite",
+      "marca": "Maison Alhambra"
+    },
+    "Léonie": {
+      "id": "p-29457a199",
+      "proveedor": "Leonie",
+      "marca": "Maison Alhambra"
+    },
+    "Yeah! Man 100ml": {
+      "id": "p-0d4b370f7",
+      "proveedor": "Yeah Man",
+      "marca": "Maison Alhambra"
+    },
+    "Sceptre Malachite": {
+      "id": "p-587c8c4f1",
+      "proveedor": "Sceptre Malechite",
+      "marca": "Maison Alhambra"
+    },
+    "Sceptre Bronzite": {
+      "id": "p-2c5b2880a",
+      "proveedor": "Sceptre Bronzite",
+      "marca": "Maison Alhambra"
+    },
+    "Jean Lowe Immortal": {
+      "id": "p-968378629",
+      "proveedor": "Jean Lowe Inmortel",
+      "marca": "Maison Alhambra"
+    },
+    "Jean Lowe Vibe": {
+      "id": "p-1b7ed740e",
+      "proveedor": "Jean Lowe Vibe",
+      "marca": "Maison Alhambra"
+    },
+    "Maître de Blue 100ml": {
+      "id": "p-44af29049",
+      "proveedor": "Maitre Ded Blue",
+      "marca": "Maison Alhambra"
+    },
+    "La Voie": {
+      "id": "p-6f71f996a",
+      "proveedor": "La Voie",
+      "marca": "Maison Alhambra"
+    },
+    "Delilah Pour Femme": {
+      "id": "p-873d093fc",
+      "proveedor": "Delilah Pour Femme",
+      "marca": "Maison Alhambra"
+    },
+    "Vulcan Baie": {
+      "id": "p-11ac5c248",
+      "proveedor": "Vulcan Baie",
+      "marca": "Maison Alhambra"
+    },
+    "Vulcan Feu": {
+      "id": "p-db190606c",
+      "proveedor": "Vulcan Feu",
+      "marca": "Maison Alhambra"
+    },
+    "Attar Al Wesal": {
+      "id": "p-bf3582cec",
+      "proveedor": "Attar Al Wesal",
+      "marca": "Al Wataniah"
+    },
+    "Sabah Al Ward": {
+      "id": "p-f20552144",
+      "proveedor": "Sabah Al Ward",
+      "marca": "Al Wataniah"
+    },
+    "Al Wataniah Durat Al Eros": {
+      "id": "p-9afaa07af",
+      "proveedor": "Durat Al Eros",
+      "marca": "Al Wataniah"
+    },
+    "Ameerati": {
+      "id": "p-fa4b1bddf",
+      "proveedor": "Ameerati",
+      "marca": "Al Wataniah"
+    },
+    "Noire Absolute": {
+      "id": "p-a004fe992",
+      "proveedor": "Noire Absolut",
+      "marca": "Arabiyat"
+    },
+    "Noirè EDP": {
+      "id": "p-a7569a451",
+      "proveedor": "Noire Edp",
+      "marca": "Arabiyat"
+    },
+    "Fondue Velvet Dip": {
+      "id": "p-746d80b6c",
+      "proveedor": "Fondue Velvet Dip",
+      "marca": "Arabiyat"
+    },
+    "Riiffs Freeze in Flames": {
+      "id": "p-2323172cb",
+      "proveedor": "Freeze In Flames",
+      "marca": "Arabiyat"
+    },
+    "Prestige Marwa": {
+      "id": "p-54a8c1c3b",
+      "proveedor": "Prestige Marwa",
+      "marca": "Arabiyat"
+    },
+    "Liquid Brun": {
+      "id": "p-96ea595b4",
+      "proveedor": "Liquid Brun",
+      "marca": "French Avenue"
+    },
+    "Liquid Brun Limited Edition": {
+      "id": "p-49b457060",
+      "proveedor": "Liquid Brun Especial Edition",
+      "marca": "French Avenue"
+    },
+    "Spectre Ghost": {
+      "id": "p-33bde854b",
+      "proveedor": "Ghost Spectre",
+      "marca": "French Avenue"
+    },
+    "Veneno Strait do Parfum": {
+      "id": "p-a58126f79",
+      "proveedor": "Veneno",
+      "marca": "French Avenue"
+    },
+    "Veneno Bianco": {
+      "id": "p-abf02e651",
+      "proveedor": "Veneno Blanco",
+      "marca": "French Avenue"
+    },
+    "Veneno Scarlet": {
+      "id": "p-2f8f21d1d",
+      "proveedor": "Veneno Scarlet",
+      "marca": "French Avenue"
+    },
+    "Amber Empire": {
+      "id": "p-5340686ab",
+      "proveedor": "Amber Empire",
+      "marca": "French Avenue"
+    },
+    "Aether": {
+      "id": "p-6e0eae936",
+      "proveedor": "Aether",
+      "marca": "French Avenue"
+    },
+    "Jungle Vibe": {
+      "id": "p-bbfe4d34d",
+      "proveedor": "Jungle Vibe",
+      "marca": "Rayhaan"
+    },
+    "Tropical Vibe": {
+      "id": "p-fdd630ae2",
+      "proveedor": "Tropical Vibe",
+      "marca": "Rayhaan"
+    },
+    "Italia Pour Homme": {
+      "id": "p-e518fc9ae",
+      "proveedor": "Italia Pour Homme",
+      "marca": "Rayhaan"
+    },
+    "Rayhaan Obsidian": {
+      "id": "p-f062a2057",
+      "proveedor": "Obsidian",
+      "marca": "Rayhaan"
+    },
+    "Rayhaan Elixir": {
+      "id": "p-0f1e95f8b",
+      "proveedor": "Rayhaan Elixir",
+      "marca": "Rayhaan"
+    },
+    "Rayhaan Ocean Rush": {
+      "id": "p-83a44410b",
+      "proveedor": "Rayhaan Ocean Rush",
+      "marca": "Rayhaan"
+    },
+    "Rayhaan Aquatica": {
+      "id": "p-b23086d5f",
+      "proveedor": "Rayhaan Aquatica",
+      "marca": "Rayhaan"
+    },
+    "Rayhaan Valhalla": {
+      "id": "p-798ffd3ef",
+      "proveedor": "Rayhaan Valhalla",
+      "marca": "Rayhaan"
+    },
+    "Stallion 53 100ml": {
+      "id": "p-6121556fc",
+      "proveedor": "Stallion 53",
+      "marca": "Emper"
+    },
+    "Hawas for Him": {
+      "id": "p-ef5e761e5",
+      "proveedor": "Hawas For Him",
+      "marca": "Rasasi"
+    },
+    "Hawas Black": {
+      "id": "p-a56092a8b",
+      "proveedor": "Hawas Black",
+      "marca": "Rasasi"
+    },
+    "Hawas for Her": {
+      "id": "p-e6df3cc00",
+      "proveedor": "Hawas For Her",
+      "marca": "Rasasi"
+    },
+    "Hawas Fire": {
+      "id": "p-fb446bddb",
+      "proveedor": "Hawas Fire",
+      "marca": "Rasasi"
+    },
+    "Hawas Tropical": {
+      "id": "p-2944bd60f",
+      "proveedor": "Hawas Tropical",
+      "marca": "Rasasi"
+    },
+    "Hawas Ice": {
+      "id": "p-0aa5dbeea",
+      "proveedor": "Hawas Ice",
+      "marca": "Rasasi"
+    },
+    "Hawas Kobra": {
+      "id": "p-93a98c78e",
+      "proveedor": "Hawas Kobra",
+      "marca": "Rasasi"
+    },
+    "Hawas Malibu": {
+      "id": "p-ba1135a62",
+      "proveedor": "Hawas Malibu",
+      "marca": "Rasasi"
+    },
+    "Hawas Diva": {
+      "id": "p-f7e43e918",
+      "proveedor": "Hawas Diva",
+      "marca": "Rasasi"
+    },
+    "Hawas Elixir": {
+      "id": "p-c38ca064d",
+      "proveedor": "Hawas elixir",
+      "marca": "Rasasi"
+    },
+    "Hawas Pink": {
+      "id": "p-b2a316970",
+      "proveedor": "Hawas Pink",
+      "marca": "Rasasi"
+    },
+    "Hawas Verde": {
+      "id": "p-6d03af97f",
+      "proveedor": "Hawas Verde",
+      "marca": "Rasasi"
+    },
+    "Asrar Throne Eclipse": {
+      "id": "p-449bbe6e0",
+      "proveedor": "Asrar Throne Eclipe",
+      "marca": "Asrar"
+    },
+    "Momento Extrait": {
+      "id": "p-d7c3513dc",
+      "proveedor": "Momento Extrait",
+      "marca": "Momento"
+    },
+    "Stronger With You Intensely": {
+      "id": "p-cfea5b7ce",
+      "proveedor": "Stronger With You Intensely",
+      "marca": "Emporio Armani"
+    },
+    "Armani Code": {
+      "id": "p-ca5d3e233",
+      "proveedor": "Armani Code",
+      "marca": "Emporio Armani"
+    },
+    "Jean Paul Scandal": {
+      "id": "p-c4dd55d95",
+      "proveedor": "Jean Paul Scandal",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Jean Paul Le Male Elixir": {
+      "id": "p-6d9ce72a0",
+      "proveedor": "Jean Paul Le Male Elixir",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Jean Paul Le Male Le Parfum": {
+      "id": "p-3d24d929d",
+      "proveedor": "Jean Paul Le Male Le Parfum",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Jean Paul Le Beau Paradise Garden": {
+      "id": "p-b22e4f4de",
+      "proveedor": "Jean Paul Le Bau Paradise Garden",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Jean Paul Le Beau": {
+      "id": "p-0a2baf72d",
+      "proveedor": "Jean Paul Le Bau",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Jean Paul Scandal Intense": {
+      "id": "p-a9e01e360",
+      "proveedor": "Scandal Intense",
+      "marca": "Jean Paul Gaultier"
+    },
+    "Issey Miyake L’Eau d’Issey Pour Homme": {
+      "id": "p-ba5d259c7",
+      "proveedor": "Pour Homme",
+      "marca": "Issey Miyake"
+    },
+    "Issey Miyake L’Eau d’Issey": {
+      "id": "p-19eb9c204",
+      "proveedor": "L.Eau D.Issey",
+      "marca": "Issey Miyake"
+    },
+    "Xerjoff Naxos": {
+      "id": "p-1176c92ef",
+      "proveedor": "Xerjoff Naxos",
+      "marca": "Xerjoff"
+    },
+    "Xerjoff Erba Pura": {
+      "id": "p-f11907845",
+      "proveedor": "Xerjoff Erba Pura",
+      "marca": "Xerjoff"
+    },
+    "Xerjoff Erba Gold": {
+      "id": "p-57a900d65",
+      "proveedor": "Xerjoff Erba Gold",
+      "marca": "Xerjoff"
+    },
+    "Game of Spades Wild Card": {
+      "id": "p-9c37cf4f0",
+      "proveedor": "Game Of Spades Wild Card",
+      "marca": "Game of Spades"
+    },
+    "Royal Game of Spades": {
+      "id": "p-31e9440b3",
+      "proveedor": "Milano Game Of Spades Royale",
+      "marca": "Game of Spades"
+    },
+    "Game of Spades Diamonds": {
+      "id": "p-4c7f64aa7",
+      "proveedor": "Game Of Spades Diamonds",
+      "marca": "Game of Spades"
+    },
+    "Game of Spades Full House": {
+      "id": "p-2bf76071d",
+      "proveedor": "Game Of Spades Full House",
+      "marca": "Game of Spades"
+    },
+    "Game of Spades King": {
+      "id": "p-579a05707",
+      "proveedor": "Game Of Spades King",
+      "marca": "Game of Spades"
+    },
+    "Versace Eros": {
+      "id": "p-4ccddd326",
+      "proveedor": "Versace Eros M",
+      "marca": "Versace"
+    },
+    "Versace Eros Flame": {
+      "id": "p-326dc8e1d",
+      "proveedor": "Versace Eros Flame",
+      "marca": "Versace"
+    },
+    "Dolce & Gabbana Light Blue EDT": {
+      "id": "p-9f329e35d",
+      "proveedor": "Dolce Y Gabana Ligh Blue Edt",
+      "marca": "Dolce & Gabbana"
+    },
+    "Dolce & Gabbana Devotion": {
+      "id": "p-d46458d93",
+      "proveedor": "Dolce Gabbana Devotion",
+      "marca": "Dolce & Gabbana"
+    },
+    "Valentino Born in Roma": {
+      "id": "p-5f761ae36",
+      "proveedor": "Valentino Born In Roma",
+      "marca": "Valentino"
+    },
+    "Yves Saint Laurent": {
+      "id": "p-1d9ac107f",
+      "proveedor": "Yves Saint Laurent Edp",
+      "marca": "Yves Saint Laurent"
+    },
+    "Montale Arabians Tonka": {
+      "id": "p-d92bb0ffe",
+      "proveedor": "Montale Arabians Tonka",
+      "marca": "Montale"
+    },
+    "Montale Sensual Instinct": {
+      "id": "p-885f4990e",
+      "proveedor": "Montale Sensual Instinct",
+      "marca": "Montale"
+    },
+    "Montale Starry Night Intense": {
+      "id": "p-9dcfccbdf",
+      "proveedor": "Montale Starry Night Intense",
+      "marca": "Montale"
+    },
+    "Mancera Red Tobacco": {
+      "id": "p-6f04c32a7",
+      "proveedor": "Mancera Red Tobacco",
+      "marca": "Montale"
+    },
+    "Montale Starry Night": {
+      "id": "p-0cf6bc5b9",
+      "proveedor": "Montale Starry Night",
+      "marca": "Montale"
+    },
+    "Carolina Herrera Good Girl": {
+      "id": "p-53d89a3e6",
+      "proveedor": "Good Girl Carolina Herrera",
+      "marca": "Carolina Herrera"
+    },
+    "212 VIP Rosé": {
+      "id": "p-0e58fa6a2",
+      "proveedor": "212 Vip Rose",
+      "marca": "Carolina Herrera"
+    },
+    "Azzaro The Most Wanted Intense": {
+      "id": "p-116ec4fa6",
+      "proveedor": "The Most Wanted Intense",
+      "marca": "Azzaro"
+    },
+    "Azzaro By Night": {
+      "id": "p-40b0cf191",
+      "proveedor": "Azzaro By Night",
+      "marca": "Azzaro"
+    },
+    "Azzaro Most Wanted": {
+      "id": "p-7a14e4be2",
+      "proveedor": "Azzaro Most Wanted",
+      "marca": "Azzaro"
+    },
+    "Azzaro The Most Wanted EDP": {
+      "id": "p-b212f7749",
+      "proveedor": "Azzaro The Most Wanted Edp",
+      "marca": "Azzaro"
+    },
+    "Tom Ford Costa Azzurra": {
+      "id": "p-b08c74c57",
+      "proveedor": "Tom Ford Costa Azzurra",
+      "marca": "Tom Ford"
+    },
+    "Sabrina Carpenter Cherry Baby": {
+      "id": "p-208b221aa",
+      "proveedor": "Sabrina Cherry Baby",
+      "marca": "Sabrina Carpenter"
+    },
+    "Black XS": {
+      "id": "p-260f32602",
+      "proveedor": "Black XS",
+      "marca": "Paco Rabanne"
+    },
+    "Invictus Victory": {
+      "id": "p-867719c8f",
+      "proveedor": "Invictus Victory",
+      "marca": "Paco Rabanne"
+    },
+    "Lorenzo Pazzaglia": {
+      "id": "p-ddb98f7ef",
+      "proveedor": "Lozernzo passaglia",
+      "marca": "Lorenzo Pazzaglia"
+    },
+    "Body Splash Pure Seduction": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Amber Romance": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Love Spell": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Velvet Petals": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Bare Vanilla": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Coconut Passion": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Temptation": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Midnight Bloom": {
+      "id": "p-07145a42d",
+      "proveedor": "Body splash Victorias Secret",
+      "marca": "Victoria’s Secret"
+    },
+    "Body Splash Haya": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Teriaq": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Eclaire": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Noble Blush": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Yara Rosa": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Fakhar Rose": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Natural Intense": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "Body Splash Cherry Intense": {
+      "id": "p-a43f104c4",
+      "proveedor": "Body Splash Lattafa",
+      "marca": "Lattafa"
+    },
+    "9AM": {
+      "id": "p-9am-afnan",
+      "proveedor": "9AM",
+      "marca": "Afnan"
+    },
+    "9PM Elixir": {
+      "id": "p-9pm-elixir",
+      "proveedor": "9PM Elixir",
+      "marca": "Afnan"
+    },
+    "Club de Nuit Intenso Fuego": {
+      "id": "p-cdn-intenso-fuego",
+      "proveedor": "Cdn Intenso Fuego",
+      "marca": "Armaf"
+    },
+    "Odyssey Mega": {
+      "id": "p-f38e54cd5",
+      "proveedor": "Odyssey Mega",
+      "marca": "Armaf"
+    },
+    "Asad Polar": {
+      "id": "p-asad-polar",
+      "proveedor": "Asad Polar",
+      "marca": "Lattafa"
+    },
+    "Atlas Glacial Valley": {
+      "id": "p-e2ba93167",
+      "proveedor": "Atlas Glacial Valley",
+      "marca": "Lattafa"
+    },
+    "Khamrah Mira": {
+      "id": "p-khamrah-mira",
+      "proveedor": "Khamrah Mira",
+      "marca": "Lattafa"
+    },
+    "Kit Yara": {
+      "id": "p-7740ae929",
+      "proveedor": "Kit Yara",
+      "marca": "Lattafa"
+    },
+    "Sakeena": {
+      "id": "p-sakeena",
+      "proveedor": "Sakeena",
+      "marca": "Lattafa"
+    },
+    "Riiffs Freeze EDP": {
+      "id": "p-freeze-edp",
+      "proveedor": "Freeze EDP",
+      "marca": "Arabiyat"
+    },
+    "Liquid Brun Eau de Brun": {
+      "id": "p-liquid-brun-eau-de-brun",
+      "proveedor": "Liquid Brun Eau de Brun",
+      "marca": "French Avenue"
+    },
+    "Carolina Herrera La Bomba": {
+      "id": "p-d45b8a272",
+      "proveedor": "Carolina Herrera La Bomba",
+      "marca": "Carolina Herrera"
+    }
+  }
+}
